@@ -59,3 +59,24 @@ let loggedIn5 = NaN;
 let valueInBoolean5 = Boolean(loggedIn5);
 console.log(valueInBoolean5); //false
 console.log(typeof valueInBoolean5); //boolean
+
+//************************** Operation ********************************
+
+let str1= "Hello";
+let str2= "Shreyan";
+
+let str3 = str1 + str2; //concatenation
+console.log(str3); //HelloShreyan
+
+console.log("1" + 2); //12
+console.log(1 + "2"); //12
+
+console.log("1" + 2 + 2); //122
+console.log(1 + 2 + "2"); //32
+
+console.log(+true); //1
+console.log(+false); //0
+
+//console.log(true+); //not allowed
+
+console.log(+""); //0
